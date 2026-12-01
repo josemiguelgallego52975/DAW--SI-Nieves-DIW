@@ -1,0 +1,36 @@
+$morado: rgb(155,11,145);
+$grisOscuro:#333;
+$blanco:#fff;
+$navbar-background-color:$morado;
+
+$border-color:$grisOscuro;
+
+.container{
+    margin: 0 auto;
+}
+
+nav{
+    background-color: $navbar-background-color;
+    padding: 0.2rem;
+    ul{
+        li.active{
+            color: $blanco;
+        }
+        li{
+            display: inline-block;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            color: $grisOscuro;
+
+            a{
+                list-style: none;
+            }
+        }
+    }
+}
+
+$figure-withd:25%;
+
+figure.card{
+    border: $border-withd $border-color $border-;
+}
