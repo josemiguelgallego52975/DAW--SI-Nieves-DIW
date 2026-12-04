@@ -1,0 +1,11 @@
+// Fichero final: reúne todos los parciales con @use
+@use "colores";
+@use "dimensiones";
+@use "funciones";
+@use "mixins";
+@use "layout";
+@use "navegador";
+@use "tarjetas";
+@use "tabla";
+@use "botones";
+@use "utilities"; // el fichero _utilities.scss que os dieron

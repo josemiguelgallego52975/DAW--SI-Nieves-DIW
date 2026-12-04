@@ -1,0 +1,21 @@
+// ===== MIXINS =====
+
+// 1) Fondo con gradiente: $inicial = color del botón, $final = color base
+@mixin gradiente($inicial, $final) {
+  background: $inicial; // fallback
+  background: linear-gradient(to bottom, $inicial, $final);
+}
+
+// 2) Duración de la transformación
+@mixin duracion($tiempo) {
+  transition: transform $tiempo ease-in-out;
+}
+
+// 3) Animación que gira N vueltas
+@mixin girar($vueltas, $tiempo: 2s) {
+  @keyframes girar-#{$vueltas} {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg * $vueltas); }
+  }
+  animation: girar-#{$vueltas} $tiempo linear;
+}

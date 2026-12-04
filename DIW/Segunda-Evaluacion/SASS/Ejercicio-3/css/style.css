@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+  color: #000000;
+  background: #fff;
+}
+
+.contenedor {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+nav {
+  background: #9b6e93;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+}
+nav a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 10px;
+  margin-right: 20px;
+}
+nav a:first-child {
+  color: #ffffff;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+.tarjetas {
+  display: flex;
+  justify-content: space-around;
+  margin: 10px 0;
+}
+
+.tarjeta {
+  width: 90px;
+  height: 110px;
+  border: 1px solid #666666;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 8px;
+  padding: 5px;
+}
+.tarjeta img {
+  width: 75px;
+  height: 25px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.tarjeta img:hover {
+  transition: transform 1s ease-in-out;
+  animation: girar-3 2s linear;
+}
+@keyframes girar-3 {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(1080deg);
+  }
+}
+
+table {
+  width: 260px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  font-size: 8px;
+}
+table th, table td {
+  border: 1px solid #999999;
+  padding: 6px;
+  text-align: left;
+}
+table th {
+  background: #fff;
+  text-align: center;
+}
+table td {
+  background: #cccccc;
+}
+table td:first-child {
+  background: #888888;
+}
+
+.botones {
+  width: 260px;
+  margin: 10px auto;
+}
+
+.boton {
+  display: inline-block;
+  min-width: 30px;
+  height: 16px;
+  line-height: 16px;
+  text-align: center;
+  font-size: 8px;
+  border: 1px solid #999999;
+  border-radius: 2px;
+  margin-right: 3px;
+  cursor: pointer;
+}
+.boton-error {
+  background: #ff0000;
+  background: linear-gradient(to bottom, #ff0000, #cccccc);
+}
+.boton-warning {
+  background: #ffff66;
+  background: linear-gradient(to bottom, #ffff66, #cccccc);
+}
+.boton-accepted {
+  background: #118800;
+  background: linear-gradient(to bottom, #118800, #cccccc);
+}
+.boton-normal {
+  background: #0066ff;
+  background: linear-gradient(to bottom, #0066ff, #cccccc);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.p-0 {
+  padding: 0rem;
+}
+
+.p-1 {
+  padding: 0.5rem;
+}
+
+.p-2 {
+  padding: 1rem;
+}
+
+.p-3 {
+  padding: 1.5rem;
+}
+
+.p-4 {
+  padding: 2rem;
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,17 @@
+// ===== COLORES =====
+$base: #cccccc;
+$texto: #000000;
+$fondo-nav: #9b6e93;
+$texto-nav: #ffffff;
+$borde-tarjeta: #666666;
+$borde-tabla: #999999;
+$celda-oscura: #888888;
+$celda-clara: #cccccc;
+
+// Color de cada botón (el color final del gradiente será siempre $base)
+$botones: (
+  error: #ff0000,
+  warning: #ffff66,
+  accepted: #118800,
+  normal: #0066ff
+);

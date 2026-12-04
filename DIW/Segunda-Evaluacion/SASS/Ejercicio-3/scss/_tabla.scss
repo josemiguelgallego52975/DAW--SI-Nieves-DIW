@@ -1,0 +1,26 @@
+@use "colores" as c;
+@use "dimensiones" as d;
+
+table {
+  width: d.$tabla-ancho;
+  margin: 0 auto;
+  border-collapse: collapse;
+  font-size: 8px;
+
+  th, td {
+    border: 1px solid c.$borde-tabla;
+    padding: d.$espacio * 0.6;
+    text-align: left;
+  }
+
+  th {
+    background: #fff;
+    text-align: center;
+  }
+
+  td {
+    background: c.$celda-clara;
+
+    &:first-child { background: c.$celda-oscura; }
+  }
+}

@@ -1,0 +1,17 @@
+@use "colores" as c;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+  color: c.$texto;
+  background: #fff;
+}
+
+.contenedor {
+  max-width: 800px;
+  margin: 0 auto;
+}

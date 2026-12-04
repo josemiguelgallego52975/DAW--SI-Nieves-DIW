@@ -1,0 +1,24 @@
+@use "colores" as c;
+@use "dimensiones" as d;
+
+nav {
+  background: c.$fondo-nav;
+  height: d.$nav-alto;
+  display: flex;
+  align-items: center;
+  padding: 0 d.$espacio * 3;
+
+  a {
+    color: c.$texto;
+    text-decoration: none;
+    font-size: 10px;
+    margin-right: d.$espacio * 2;
+
+    &:first-child {
+      color: c.$texto-nav;
+      font-weight: bold;
+    }
+
+    &:hover { text-decoration: underline; }
+  }
+}

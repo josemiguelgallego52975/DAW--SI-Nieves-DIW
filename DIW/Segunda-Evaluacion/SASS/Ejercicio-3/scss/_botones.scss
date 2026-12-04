@@ -1,0 +1,29 @@
+@use "sass:map";
+@use "colores" as c;
+@use "dimensiones" as d;
+@use "mixins" as m;
+
+.botones {
+  width: d.$tabla-ancho;
+  margin: d.$espacio auto;
+}
+
+.boton {
+  display: inline-block;
+  min-width: d.$boton-ancho;
+  height: d.$boton-alto;
+  line-height: d.$boton-alto;
+  text-align: center;
+  font-size: 8px;
+  border: 1px solid c.$borde-tabla;
+  border-radius: 2px;
+  margin-right: 3px;
+  cursor: pointer;
+
+  // Una clase por cada color del mapa: .boton-error, .boton-warning...
+  @each $nombre, $color in c.$botones {
+    &-#{$nombre} {
+      @include m.gradiente($color, c.$base);
+    }
+  }
+}
