@@ -1,0 +1,10 @@
+npm init vue@latest
+
+nombre pakete
+nombre proyecto
+
+typeScript: NO
+Seleccionar: NADA (X2)
+Skip: No
+
+Los comandos que aparecen

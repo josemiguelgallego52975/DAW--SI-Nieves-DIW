@@ -24,7 +24,7 @@ const incrementarEdad=()=>{
     <p>Nombre: {{ objeto.nombre }}</p>
     <p>Edad: {{ objeto.edad }}</p>
     <p>Email: {{ objeto.email }}</p>
-    <button @onclick="incrementarEdad">Incrementar Edad</button>
+    <button @onclick="incrementarEdad">Cumplir Años</button>
     
   </main>
 </template>
