@@ -1,9 +1,8 @@
 <script setup>
-import TheWelcome from '../components/TheWelcome.vue'
 </script>
 
 <template>
   <main>
-    <TheWelcome />
+      <img alt="Publicidad" src="@/assets/publicidad.jpg" width="500" height="400" />
   </main>
 </template>

@@ -9,18 +9,22 @@ const password = ref("")
 
 function login() {
   // Llamamos a la función del store pasando los .value de los inputs
-  const accesoCorrecto = store.iniciarSesion(dni.value, password.value)
+  store.iniciarSesion(dni.value, password.value)
 
-  if (accesoCorrecto) {
+  const acceso = store.encontrado
+
+  if (store.encontrado) {
     alert("¡Bienvenido a tu banca online!")
-    // router.push('/cuenta') // <-- Aquí iría la ruta a la que quieras redirigir
+  }else{
+    alert("Datos Incorrectos")
   }
 }
 </script>
 
 
 <template>
-    <h1>Acceso a tu banca online</h1>
+    <v-if>
+      <h1>Acceso a tu banca online</h1>
     <p>
         <label for="dni">Dni: </label>
         <input type="text" name="dni" id="dni" v-model="dni">
@@ -32,5 +36,5 @@ function login() {
     </p>
 
     <p><button type="submit" @click="login">Iniciar sesión</button></p>
-    <img src="" alt="Publicidad">
+    </v-if>
 </template>

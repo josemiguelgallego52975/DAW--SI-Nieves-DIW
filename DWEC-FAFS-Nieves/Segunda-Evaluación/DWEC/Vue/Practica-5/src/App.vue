@@ -1,19 +1,23 @@
 <script setup>
 import { RouterLink, RouterView } from 'vue-router'
-import HelloWorld from './components/HelloWorld.vue'
-import LoginView from './views/loginView.vue';
+import LoginComponente from './components/loginComponente.vue';
+import { useUsuariosStore } from '@/stores/usuarios';
+
+const store = useUsuariosStore()
+
 </script>
 
 <template>
   <header>
-    <img alt="Vue logo" class="logo" src="@/assets/logo.svg" width="125" height="125" />
 
     <div class="wrapper">
-      <LoginView/>
+      <LoginComponente v-if="store.encontrado!=true" />
+      <h1 v-else>Bienvenidx!</h1>
 
       <nav>
         <RouterLink to="/">Home</RouterLink>
-        <RouterLink to="/about">About</RouterLink>
+        <RouterLink to="/consulta" v-if="store.encontrado==true">Consultas</RouterLink>
+        <RouterLink to="/movimiento" v-if="store.encontrado==true">Transcciones</RouterLink>
       </nav>
     </div>
   </header>
